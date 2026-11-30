@@ -1,16 +1,50 @@
-# React + Vite
+# Support Ticket Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small Support Ticket Dashboard built using React.js and Vite for the RSVR Technologies ReactJS Development Internship assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Load and display tickets using a mock API.
+- Filter tickets by Open, In Progress and Resolved status.
+- Update ticket status using a dropdown.
+- Handle failed save attempts with an error message.
+- Retry saving the status successfully.
+- Keyboard-friendly buttons and dropdowns.
 
-## React Compiler
+## Starting Ticket Data
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| ID | Title | Status |
+|---|---|---|
+| 101 | Invoice PDF fails to download | Open |
+| 102 | Update billing contact | In Progress |
+| 103 | Duplicate confirmation email | Resolved |
 
-## Expanding the Oxlint configuration
+## How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Make sure Node.js is installed.
+
+
+npm install
+npm run dev
+
+Open the local URL shown in the terminal (usually http://localhost:5173).
+
+## How to Test Failed Save and Retry
+
+1. Open the application.
+2. Change ticket 101 status from Open to In Progress.
+3. Click Save. The first attempt will fail intentionally.
+4. An error message will appear, and the saved status will remain Open.
+5. Click Retry. The status will now be updated to In Progress.
+6. Check the filters to verify the updated status.
+
+**Note:** Reloading the page resets the failed save test.
+
+
+## AI Tool Usage
+
+- **ChatGPT:** Used to understand the project requirements and plan the implementation.
+- **Claude:** Used for coding guidance and improving the CSS design.
+- My original CSS is commented out in the code for reference.
+
+I manually checked the main features, including ticket loading, filtering, status updates, failed save handling and retry functionality.
